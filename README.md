@@ -1,4 +1,4 @@
-# Day 6: Semantic Segmentation as a ROS2 Node
+# Semantic Segmentation as a ROS2 Node
 
 **Vamshikrishna Gadde | MS Robotics and Autonomous Systems, ASU, Dec 2026**
 
@@ -6,7 +6,7 @@
 
 ## The Problem
 
-Days 1 through 5 put boxes around objects. Boxes work for cars and people. But you cannot put a box around road. You cannot box sky or driveable space. Those are not objects. They are the scene itself.
+The earlier projects put boxes around objects. Boxes work for cars and people. But you cannot put a box around road. You cannot box sky or driveable space. Those are not objects. They are the scene itself.
 
 Semantic segmentation labels every single pixel with a class. 465,750 labels from one image. The planning module finally sees the full picture.
 
@@ -136,7 +136,7 @@ Any ROS2 robot drops this node in and immediately has real-time segmentation. Ru
 
 ## Connection to the Series
 
-Day 8 adds LiDAR depth to this segmentation pipeline. Every pixel then has a class (what is it?) and a distance (how far?). That combination is what a complete AV perception stack requires.
+Depth completion adds LiDAR depth to this segmentation pipeline. Every pixel then has a class (what is it?) and a distance (how far?). That combination is what a complete AV perception stack requires.
 
 ---
 
